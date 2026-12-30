@@ -1,0 +1,17 @@
+name = "SOFOpt"
+uuid = "0d6e05dc-3fe6-43fb-a1d3-40a6e91a0b52"
+version = "0.2.0"
+authors = ["Andrea Drius"]
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+
+[compat]
+julia = "1.10"
+
+[extras]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["LinearAlgebra", "Test"]
